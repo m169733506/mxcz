@@ -11,4 +11,5 @@
 <img width="1212" height="658" alt="屏幕截图 2026-12-06 103308" src="https://github.com/user-attachments/assets/dad81717-5df0-41a4-9621-d659cce70bfe" />
 
 5. 总结
+   
   使用 Nmap 的服务版本识别功能发现 Windows 靶机 8000 端口运行 Easy File Sharing Web Server，随后通过 Searchsploit 在本地 Exploit-DB 漏洞库中检索相关漏洞。检索结果需要结合具体版本进一步核对，不能直接运行不匹配的脚本。
